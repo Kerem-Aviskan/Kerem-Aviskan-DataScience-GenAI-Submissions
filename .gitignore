@@ -1,0 +1,6 @@
+# Large or module-owned data (see each folder's README)
+Seminar-02-Data-Cleaning-and-Feature-Engineering/data/olist/
+Seminar-09-RAG-and-Agentic-AI/data/NotebookLM/
+.ipynb_checkpoints/
+__pycache__/
+.DS_Store
