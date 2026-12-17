@@ -1,4 +1,4 @@
-# IB2AD0 Data Science & Generative AI: Seminar Work
+# IB2AD0 Data Science & Generative AI: Seminar Work and Individual Assignment
 **Kerem Aviskan, University of Warwick (Warwick Business School), 2026-27**
 
 This repository holds my completed seminar tasks for IB2AD0, **one folder per seminar**. Every folder has a README (the brief, the approach and *why*, key results with numbers) and a notebook that has been run end to end, with its outputs saved.
@@ -16,6 +16,11 @@ This repository holds my completed seminar tasks for IB2AD0, **one folder per se
 | 9 | [Seminar-09-RAG-and-Agentic-AI](Seminar-09-RAG-and-Agentic-AI) | Build your own RAG; agents | Chunking, TF-IDF embeddings, semantic search, augmented prompts, retrieval evaluation | Module slides (NotebookLM.zip) |
 
 Session 1 had no seminar. Session 10 covers the end-point assessment.
+
+## Individual assignment
+| Folder | Topic | Key methods | Data |
+|---|---|---|---|
+| [Individual-Assignment-Parkinsons-Voice](Individual-Assignment-Parkinsons-Voice) | Which Parkinson's voice model survives honest testing? | Participant-level splits, locked test set, LR/DT/RF/GBDT, PyTorch MLP, feature families, cross-hospital check | Istanbul (Sakar et al., 2019), Oxford (Little et al., 2007) |
 
 ## Working principles used throughout
 1. **Baseline first.** Every model is compared with "predict the majority class", so the improvement is measured, not assumed.
