@@ -51,7 +51,7 @@ pip install datasets pandas pyarrow numpy matplotlib scikit-learn joblib transfo
 
 Every file is a Python script with `# %%` cells, so it runs as a notebook in VS Code or Jupyter. Outputs go to `ASS1/data/parhaf/` on my machine (set `PARHAF_BASE` to change it) and `/content/parhaf/` on Colab.
 
-**On Colab** each notebook is its own runtime, so run steps 1 and 2 first in the same notebook as step 4 or 7. Google Drive is not used.
+**On Colab** each notebook is its own runtime, so run steps 1 and 2 first in the same notebook as step 4 or 7. Google Drive is not used. The exact run behind the reported BERT numbers, with every printed output, is saved in [`colab/colab_gpu_run_NB1_NB2_NB4_NB7.ipynb`](colab/colab_gpu_run_NB1_NB2_NB4_NB7.ipynb).
 **LLM steps:** run first with `DRY_RUN = True` (fake answers, free). The real run needs an Anthropic account (`ant auth login` or `ANTHROPIC_API_KEY`); every raw answer is saved as it arrives, so an interrupted run never pays twice. Haiku 5.5 does not accept `temperature`, and its default thinking block comes before the text, so the code turns thinking off and reads the text block by type.
 
 ## Rules that keep the numbers honest
@@ -67,6 +67,7 @@ notebooks/      the eight steps
 results/        small result files (CSV, JSON) behind every number above
 figures/        all figures
 supplementary/  smoke test: runs steps 1 to 6 end to end on fake PARHAF-format data
+colab/          the Colab GPU run, with its outputs, that produced the BERT results (steps 1, 2, 4, 7 in one runtime)
 ```
 `supplementary/S_smoke_test.py` never touches the real data and its scores mean nothing; it only proves the pipeline runs (last result: all six steps ran, 19 Dec 2026).
 
