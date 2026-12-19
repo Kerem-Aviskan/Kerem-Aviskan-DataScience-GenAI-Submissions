@@ -1,0 +1,4 @@
+model,text,macro_f1,accuracy,top3
+Baseline (biggest chapter),any,0.024,0.279,
+TF-IDF + LR (C=100),text_full,0.705,0.83,0.96
+TF-IDF + LR (C=100),text_noshortcut,0.7,0.828,0.958

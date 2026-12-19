@@ -1,0 +1,7 @@
+model,accuracy_100,macro_f1_100
+Baseline,0.28,0.027
+TF-IDF text_full,0.8,0.687
+TF-IDF text_noshortcut,0.79,0.684
+BERT,0.81,0.668
+LLM few_shot,0.86,0.709
+LLM zero_shot,0.8,0.671

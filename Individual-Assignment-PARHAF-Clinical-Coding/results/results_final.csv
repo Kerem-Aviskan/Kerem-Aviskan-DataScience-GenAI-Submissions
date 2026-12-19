@@ -1,0 +1,5 @@
+model,macro_f1,macro_f1_95ci,accuracy,top3,cost_per_letter
+Baseline (biggest chapter),0.024,0.022 to 0.026,0.278,,free
+TF-IDF + LR (text_full),0.632,0.561 to 0.684,0.813,0.962,0.28 ms CPU
+TF-IDF + LR (text_noshortcut),0.636,0.569 to 0.688,0.808,0.962,0.27 ms CPU
+"French BERT fine-tuned (text_noshortcut, head_tail)",0.673,0.616 to 0.716,0.814,0.905,7.9 ms CUDA

@@ -1,0 +1,4 @@
+model,macro_f1,accuracy,top3
+TF-IDF no-shortcut,0.636,0.808,0.962
+BERT head_tail (NB4),0.673,0.814,0.905
+BERT whole letter (NB7),0.703,0.823,0.951

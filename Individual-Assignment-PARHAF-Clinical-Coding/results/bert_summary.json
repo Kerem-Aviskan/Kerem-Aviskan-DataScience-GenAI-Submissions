@@ -1,0 +1,13 @@
+{
+ "model": "almanach/camembert-bio-base",
+ "device": "cuda",
+ "text": "text_noshortcut",
+ "truncation": "head_tail",
+ "max_len": 512,
+ "frozen_best_val_macro_f1": 0.445,
+ "frozen_best_epoch": 5,
+ "finetuned_best_val_macro_f1": 0.665,
+ "finetuned_best_epoch": 7,
+ "chosen": "fine-tuned",
+ "test_seconds_per_letter": 0.0079
+}

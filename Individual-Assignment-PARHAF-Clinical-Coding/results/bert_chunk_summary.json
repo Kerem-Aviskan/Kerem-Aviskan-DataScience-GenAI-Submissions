@@ -1,0 +1,14 @@
+{
+ "model": "almanach/camembert-bio-base",
+ "text": "text_noshortcut",
+ "method": "chunks, mean of probabilities",
+ "max_len": 512,
+ "overlap": 64,
+ "max_chunks": 8,
+ "chunks_per_train_letter": 2.72,
+ "best_val_macro_f1": 0.709,
+ "best_epoch": 8,
+ "nb4_head_tail_best_val_macro_f1": 0.665,
+ "test_seconds_per_letter": 0.0035,
+ "chunks_per_test_letter": 2.71
+}

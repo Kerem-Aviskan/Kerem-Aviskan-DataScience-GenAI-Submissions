@@ -1,7 +1,7 @@
 # IB2AD0 Data Science & Generative AI: Seminar Work and Individual Assignment
 **Kerem Aviskan, University of Warwick (Warwick Business School), 2026-27**
 
-This repository holds my completed seminar tasks for IB2AD0, **one folder per seminar**. Every folder has a README (the brief, the approach and *why*, key results with numbers) and a notebook that has been run end to end, with its outputs saved.
+This repository holds my completed seminar tasks for IB2AD0, **one folder per seminar**, and my individual assignment project. Every folder has a README (the brief, the approach and *why*, key results with numbers) and a notebook that has been run end to end, with its outputs saved.
 
 ## Seminars
 | # | Folder | Topic | Key methods | Data |
@@ -20,7 +20,11 @@ Session 1 had no seminar. Session 10 covers the end-point assessment.
 ## Individual assignment
 | Folder | Topic | Key methods | Data |
 |---|---|---|---|
-| [Individual-Assignment-Parkinsons-Voice](Individual-Assignment-Parkinsons-Voice) | Which Parkinson's voice model survives honest testing? | Participant-level splits, locked test set, LR/DT/RF/GBDT, PyTorch MLP, feature families, cross-hospital check | Istanbul (Sakar et al., 2019), Oxford (Little et al., 2007) |
+| [Individual-Assignment-PARHAF-Clinical-Coding](Individual-Assignment-PARHAF-Clinical-Coding) | **Can a hospital trust an AI coder?** ICD-10 coding of French hospital letters | TF-IDF + logistic regression, shortcut test, fine-tuned French medical BERT (CamemBERT-bio), LLM structured extraction (zero-/few-shot), retrieval-augmented generation, locked test with paired bootstrap | PARHAF (Health Data Hub, 4,259 fictional patients) |
+
+Headline: on 851 locked-test patients, TF-IDF (macro-F1 0.636, top-3 0.962) and the fine-tuned BERT (0.673, top-3 0.905) are statistically level; the LLM finds the right chapter for 86% of patients but the exact code for only 15% (25% with retrieved candidate codes).
+
+An earlier exploratory project on Parkinson's voice data is kept on the [`parkinsons-voice`](../../tree/parkinsons-voice) branch.
 
 ## Working principles used throughout
 1. **Baseline first.** Every model is compared with "predict the majority class", so the improvement is measured, not assumed.

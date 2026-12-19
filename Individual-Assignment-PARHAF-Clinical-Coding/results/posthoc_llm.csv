@@ -1,0 +1,4 @@
+mode,parsed,code_exact,code_category,chapter_match,bad_format,picked_candidate,tokens_in_per_letter,usd_per_letter,dry_run
+few_shot,1.0,0.15,0.52,0.86,0.0,,8791.0,0.00094,False
+zero_shot,0.97,0.11,0.46,0.8,0.01,,2470.0,0.00034,False
+rag,0.96,0.25,0.5,0.83,0.0,0.81,2861.0,0.00037,False
