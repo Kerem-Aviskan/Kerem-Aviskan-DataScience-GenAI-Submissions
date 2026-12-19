@@ -17,7 +17,9 @@ This repository holds my completed seminar tasks for IB2AD0, **one folder per se
 
 Session 1 had no seminar. Session 10 covers the end-point assessment.
 
-## Individual assignment
+## Individual assignment (archived branch)
+> This branch keeps the earlier Parkinson's voice project. The submitted assignment is on [`main`](../../tree/main).
+
 | Folder | Topic | Key methods | Data |
 |---|---|---|---|
 | [Individual-Assignment-Parkinsons-Voice](Individual-Assignment-Parkinsons-Voice) | Which Parkinson's voice model survives honest testing? | Participant-level splits, locked test set, LR/DT/RF/GBDT, PyTorch MLP, feature families, cross-hospital check | Istanbul (Sakar et al., 2019), Oxford (Little et al., 2007) |

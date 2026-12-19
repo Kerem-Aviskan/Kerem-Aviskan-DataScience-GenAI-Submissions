@@ -1,5 +1,7 @@
 # Individual assignment: which Parkinson's voice model survives honest testing?
 
+> **Archived project.** This branch keeps an earlier exploratory project. The submitted individual assignment is the PARHAF clinical coding project on the [`main`](../../../tree/main) branch.
+
 IB2AD0 Data Science & Generative AI, 2026-27. Code and outputs referenced in my individual assignment essay.
 
 ## Question
