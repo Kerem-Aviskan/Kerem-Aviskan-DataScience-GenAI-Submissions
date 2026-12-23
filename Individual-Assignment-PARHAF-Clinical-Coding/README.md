@@ -32,7 +32,7 @@ The data are not stored in this repository: notebook 1 downloads the pinned vers
 **Recommendation:** augmentation, not automation. Show a human coder the three most likely chapters; keep every LLM-suggested code under human review with an audit log.
 
 ## How to run
-Steps 1 to 3, 5, 6 and 8 run on a laptop; steps 4 and 7 need a GPU (Google Colab T4 or better).
+Steps 1 to 3, 5, 6, 8 and 9 run on a laptop; steps 4 and 7 need a GPU (Google Colab T4 or better).
 
 ```bash
 pip install datasets pandas pyarrow numpy matplotlib scikit-learn joblib transformers torch anthropic
@@ -48,22 +48,24 @@ pip install datasets pandas pyarrow numpy matplotlib scikit-learn joblib transfo
 | 6 | `notebooks/06_locked_test.py` | Leakage asserts, one-shot scoring with bootstrap intervals, paired comparison, length analysis, per-chapter F1, errors read by hand | Session 6 (evaluation), Session 10 |
 | 7 | `notebooks/07_bert_whole_letter.py` | *Post-hoc:* BERT reads the letter in 512-token chunks and averages them | 8_01, 6_03 |
 | 8 | `notebooks/08_posthoc_extensions.py` | *Post-hoc:* LLM with retrieved candidate codes (RAG), repeat-run check, scoring of step 7 | Seminar 9 (RAG) |
+| 9 | `notebooks/09_sonnet_who_rag.py` | *Post-hoc:* Claude Sonnet 5.6 (high effort) on the same 100 patients and prompts as step 5, and a second coding pass for Sonnet and Haiku with entries looked up in WHO ICD-10 or French CIM-10 | Seminar 9 (RAG) |
 
 Every file is a Python script with `# %%` cells, so it runs as a notebook in VS Code or Jupyter. Outputs go to `ASS1/data/parhaf/` on my machine (set `PARHAF_BASE` to change it) and `/content/parhaf/` on Colab.
 
 **On Colab** each notebook is its own runtime, so run steps 1 and 2 first in the same notebook as step 4 or 7. Google Drive is not used. The exact run behind the reported BERT numbers, with every printed output, is saved in [`colab/colab_gpu_run_NB1_NB2_NB4_NB7.ipynb`](colab/colab_gpu_run_NB1_NB2_NB4_NB7.ipynb).
 **LLM steps:** run first with `DRY_RUN = True` (fake answers, free). The real run needs an Anthropic account (`ant auth login` or `ANTHROPIC_API_KEY`); every raw answer is saved as it arrives, so an interrupted run never pays twice. Haiku 5.5 does not accept `temperature`, and its default thinking block comes before the text, so the code turns thinking off and reads the text block by type.
+**Step 9** reuses the saved answers of step 5 and needs two code books in ClaML format that are not stored here: WHO ICD-10 2019 (from WHO) and CIM-10 FR 2025 (from ATIH); pass their paths with `--who` and `--fr`. Without `--run` it is a free dry run.
 
 ## Rules that keep the numbers honest
 1. One row is one patient; no patient is on both sides of a split.
 2. The locked test (851 patients) is used once. Steps 4 and 5 only write predictions; step 6 scores everything once, after asserting there is no overlap with training.
 3. Everything learned from data (vocabulary, class weights, `C`, the best epoch) uses training patients only.
 4. Macro-F1 is the headline metric because chapters are very unbalanced (Neoplasms alone is 28%).
-5. Steps 7 and 8 were designed after seeing the locked test, so they are labelled post-hoc and exploratory, and are reported apart from the official results.
+5. Steps 7, 8 and 9 were designed after seeing the locked test, so they are labelled post-hoc and exploratory, and are reported apart from the official results.
 
 ## Repository layout
 ```
-notebooks/      the eight steps
+notebooks/      the nine steps
 results/        small result files (CSV, JSON) behind every number above
 figures/        all figures
 supplementary/  smoke test: runs steps 1 to 6 end to end on fake PARHAF-format data
@@ -75,4 +77,4 @@ colab/          the Colab GPU run, with its outputs, that produced the BERT resu
 Fictional patients, one country and one language; chapter prediction is easier than real coding, which assigns several full codes per stay; the LLM was tested on 100 patients; BERT trained on 2,892 patients because 511 were kept for validation; small chapters make macro-F1 volatile; the hallucination check is a lower bound.
 
 ## AI use
-Code written with AI assistance (Claude, Anthropic) at my request, then run and checked by me; Claude Haiku 5.5 is also the model under test in steps 5 and 8. The AI declaration is in the submitted essay.
+Code written with AI assistance (Claude, Anthropic) at my request, then run and checked by me; Claude Haiku 5.5 is also the model under test in steps 5, 8 and 9, and Claude Sonnet 5.6 in step 9. The AI declaration is in the submitted essay.
