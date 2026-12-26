@@ -35,4 +35,4 @@ jupyter notebook seminar_07A_salary_eda.ipynb
 Or open it in Google Colab and upload the files from `data/`. Paths are relative to this folder.
 
 ## AI-use declaration
-This folder was produced with **Claude (Anthropic)** at Kerem Aviskan's request: the code, the notebook explanations and this README were drafted by the AI, then run end to end, and every interpretation was checked against the actual outputs. Seminar briefs, datasets and starter notebooks are from the IB2AD0 module (Warwick Business School, 2026-27). Kerem is responsible for reviewing, understanding and being able to explain all of it.
+This folder was produced with **Claude (Anthropic)** at my request: the code, the notebook explanations and this README were drafted by the AI, then run end to end, and every interpretation was checked against the actual outputs. Seminar briefs, datasets and starter notebooks are from the IB2AD0 module (Warwick Business School, 2026-27). 
