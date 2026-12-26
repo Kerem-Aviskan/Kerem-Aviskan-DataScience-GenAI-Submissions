@@ -77,4 +77,4 @@ colab/          the Colab GPU run, with its outputs, that produced the BERT resu
 Fictional patients, one country and one language; chapter prediction is easier than real coding, which assigns several full codes per stay; the LLM was tested on 100 patients; BERT trained on 2,892 patients because 511 were kept for validation; small chapters make macro-F1 volatile; the hallucination check is a lower bound.
 
 ## AI use
-Code written with AI assistance (Claude, Anthropic) at my request, then run and checked by me; Claude Haiku 5.5 is also the model under test in steps 5, 8 and 9, and Claude Sonnet 5.6 in step 9. The AI declaration is in the submitted essay.
+Code written with AI assistance (Claude, Anthropic) at my request, then run and checked by me; Claude Haiku 5.5 is also the model under test in steps 5, 8 and 9, and Claude Sonnet 5.6 in step 9.
