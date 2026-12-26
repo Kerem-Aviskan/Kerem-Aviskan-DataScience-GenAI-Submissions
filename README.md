@@ -42,4 +42,4 @@ Each notebook reads its data from its own `data/` folder. Two datasets aren't in
 Course starter notebooks: [MJMortensonWarwick/IB2AD0_Data_Science_GenerativeAI](https://github.com/MJMortensonWarwick/IB2AD0_Data_Science_GenerativeAI).
 
 ## AI-use declaration
-This repository was produced with **Claude (Anthropic)** at my request. The code, notebook explanations and READMEs were drafted by the AI, then executed end to end, and every interpretation was checked against the actual outputs. Seminar briefs, datasets and starter notebooks belong to the IB2AD0 module teaching team. I'm responsible for reviewing and understanding the work and being able to explain it.
+This repository was produced with **Claude (Anthropic)** at my request. The code, notebook explanations and READMEs were drafted by the AI, then executed end to end, and every interpretation was checked against the actual outputs. Seminar briefs, datasets and starter notebooks belong to the IB2AD0 module teaching team. I'm responsible for reviewing and understanding the work.
